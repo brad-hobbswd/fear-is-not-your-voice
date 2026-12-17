@@ -392,6 +392,20 @@ padding:100px 24px;
 
 }
 
+/* Compact three-column footer aligned to the site's dark and gold theme */
+.site-footer{padding:36px 24px 18px;border-top:1px solid rgba(199,164,106,.18);background:#111;text-align:left}
+.site-footer .footer-grid{max-width:1120px;margin:0 auto 22px;display:grid;grid-template-columns:1.15fr .7fr 1fr;gap:48px}
+.site-footer .footer-brand h3{margin:0 0 8px;color:#C7A46A;font:500 1.65rem/1.2 'Cormorant Garamond',Georgia,serif}
+.site-footer .footer-brand p,.site-footer .footer-support p{max-width:360px;margin:0;color:#c7c0b5;font-size:.94rem;line-height:1.6}
+.site-footer .footer-links,.site-footer .footer-support{display:flex;flex-direction:column;align-items:flex-start}
+.site-footer .footer-links h4,.site-footer .footer-support h4{margin:0 0 10px;color:#C7A46A;font:500 .72rem/1.4 Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.site-footer .footer-links a{margin:0 0 5px;color:#F5F1E8;text-decoration:none;font-size:.94rem}
+.site-footer .footer-links a:hover{color:#C7A46A}
+.site-footer .donation-buttons{gap:9px;margin:12px 0 0}
+.site-footer .donation-buttons a{min-width:0;padding:7px 14px;border-radius:24px;font-size:.84rem}
+.site-footer .footer-bottom{max-width:1120px;margin:0 auto;padding-top:12px;border-top:1px solid rgba(255,255,255,.09);display:flex;flex-wrap:wrap;gap:6px 24px;color:#8f8a82;font-size:.8rem}
+.site-footer .footer-bottom a{color:#C7A46A;text-decoration:none}
+@media(max-width:700px){.site-footer{padding:30px 20px 16px}.site-footer .footer-grid{grid-template-columns:1fr;gap:22px;margin-bottom:18px}.site-footer .footer-links,.site-footer .footer-support{align-items:flex-start}.site-footer .footer-bottom{flex-direction:column;gap:4px}}
 </style>
 </head>
 <body>
@@ -533,110 +547,11 @@ Living from power, love, and a sound mind through the finished work of Jesus Chr
 
 <!-- FOOTER -->
 
-<footer>
-
-<div style="max-width:900px;margin:auto;">
-
-<div style="
-width:80px;
-height:2px;
-background:#C7A46A;
-margin:0 auto 10px;
-">
-</div>
-
-<div class="footer-quote">
-Fear Is Not Your Voice
-</div>
-
-<p style="
-max-width:700px;
-margin:0 auto 10px;
-color:#c7c0b5;
-line-height:1.9;
-">
-Free to read. Optional support helps make future writing possible.
-</p>
-
-<div class="donation-buttons">
-
-<a
-href="https://cash.app/$brad1gabe"
-target="_blank"
-rel="noopener noreferrer"
-class="primary-btn">
-
-Cash App
-
-</a>
-
-<a
-href="https://paypal.me/brad1god"
-target="_blank"
-rel="noopener noreferrer"
-class="secondary-btn">
-
-PayPal
-
-</a>
-
-</div>
-
-<p style="
-max-width:700px;
-margin:0 auto 20px;
-color:#c7c0b5;
-line-height:1.9;
-">
-
-</p>
-
-<p style="
-max-width:700px;
-margin:0 auto 40px;
-color:#c7c0b5;
-line-height:1.9;
-">
-Fear may speak. Jesus has the final word.
-</p>
-
-<div style="
-width:80px;
-height:2px;
-background:#C7A46A;
-margin:0 auto 20px;
-">
-</div>
-
-<div class="footer-copy">
-© 2026 Bradley Hobbs. All Rights Reserved.
-</div>
-
-<p style="
-margin-top:15px;
-font-size:.9rem;
-color:#8f8a82;
-">
-
-Website Design by
-
-<a
-href="https://brad-hobbswd.github.io/brad-hobbswd/"
-target="_blank"
-style="
-color:#C7A46A;
-text-decoration:none;
-">
-
-Brad Hobbs Web Design
-
-</a>
-
-</p>
-
-</div>
-
-</footer>
+<footer class="site-footer"><div class="footer-grid">
+  <div class="footer-brand"><h3>Fear Is Not Your Voice</h3><p>Living from power, love, and a sound mind through the voice of Jesus.</p></div>
+  <nav class="footer-links" aria-label="Explore"><h4>Explore</h4><a href="index.html">Home</a><a href="introduction.html">Introduction</a><a href="chapters.html">Chapters</a></nav>
+  <div class="footer-support"><h4>Support</h4><p>These resources are free to read. Your support helps make future writing possible.</p><div class="donation-buttons"><a href="https://cash.app/$brad1gabe" target="_blank" rel="noopener noreferrer" class="primary-btn">Cash App</a><a href="https://paypal.me/brad1god" target="_blank" rel="noopener noreferrer" class="secondary-btn">PayPal</a></div></div>
+</div><div class="footer-bottom"><span>© 2026 Bradley Hobbs. All Rights Reserved.</span><span>Website Design by <a href="https://brad-hobbswd.github.io/brad-hobbswd/" target="_blank" rel="noopener noreferrer">Brad Hobbs Web Design</a></span></div></footer>
 
 </body>
 </html>
